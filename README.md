@@ -1,1 +1,3 @@
 # Retail Store Cleaning Services
+
+A Clarity smart contract for retail cleaning service providers managing multi-location operations. Service coordinators create cleaning schedules with frequency settings (daily, weekly, monthly), assign staff members to locations, and track upcoming service dates. Quality inspections capture scores, inspector notes, and pass/fail status for accountability. Supply inventory management monitors cleaning product quantities with reorder-level alerts to prevent stockouts. The three-map architecture (schedules, inspections, inventory) organizes operational data by location ID, making it straightforward to query information for specific retail sites. Timestamps using stacks-block-height ensure accurate inventory tracking.
